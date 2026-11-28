@@ -1,0 +1,6 @@
+{
+  "name": "ماشین حساب ساده",
+  "description": "یک ماشین حساب خیلی ساده، سریع و خوانا با فونت وزیرمتن برای محاسبات روزمره.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
