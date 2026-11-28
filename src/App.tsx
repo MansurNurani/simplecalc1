@@ -474,7 +474,7 @@ export default function App() {
             type="button"
             onClick={handleEquals}
             aria-label="مساوی"
-            className="h-14 sm:h-16 rounded-2xl bg-black hover:bg-zinc-800 active:scale-[0.97] text-white text-2xl font-medium transition-all duration-150 select-none flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+            className="h-14 sm:h-16 rounded-2xl bg-purple-600 hover:bg-purple-700 active:scale-[0.97] text-white text-2xl font-medium transition-all duration-150 select-none flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 focus-visible:ring-offset-2"
           >
             =
           </button>
